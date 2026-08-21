@@ -11,7 +11,7 @@ export default function LienHePage() {
     <>
       <PageHero
         title="Liên hệ"
-        subtitle="Gọi Hotline hoặc nhắn Zalo để được tư vấn và báo giá công trình."
+        subtitle="Gọi Hotline, nhắn Zalo hoặc Facebook Messenger để được tư vấn và báo giá."
       />
       <section className="bg-fog py-16 md:py-20">
         <div className="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-2 md:gap-16 md:px-8">
@@ -81,12 +81,12 @@ export default function LienHePage() {
                 Zalo
               </a>
               <a
-                href={company.facebookHref}
+                href={company.messengerHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink transition hover:border-brand hover:text-brand"
               >
-                Facebook
+                Nhắn Facebook
               </a>
             </div>
           </div>

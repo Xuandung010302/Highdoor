@@ -62,12 +62,12 @@ export function Footer() {
             {company.email}
           </a>
           <a
-            href={company.facebookHref}
+            href={company.messengerHref}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-3 inline-block text-sm font-medium text-brand"
           >
-            Facebook
+            Nhắn Facebook
           </a>
         </div>
       </div>

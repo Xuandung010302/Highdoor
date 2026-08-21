@@ -20,6 +20,14 @@ export const company = {
   website: "https://highdoor.vercel.app",
   zaloHref: "https://zalo.me/0888244449",
   facebookHref: "https://www.facebook.com/highdoor.0888244449.0944954449/",
+  /** Username trong URL fanpage — dùng cho link Messenger m.me */
+  facebookPageUsername: "highdoor.0888244449.0944954449",
+  /**
+   * Mở Messenger + sẵn "Hi" (khách bấm Gửi 1 lần).
+   * Khớp FAQ tự động trên Page: Hi / Xin chào.
+   * Meta không cho website tự gửi tin mà không có thao tác của khách.
+   */
+  messengerHref: `https://m.me/highdoor.0888244449.0944954449?text=${encodeURIComponent("Hi")}`,
   logoSrc: "/brand/logo.png",
   logoSrc2x: "/brand/logo@2x.png",
   tagline: "Gia công kính cường lực, nhôm Xingfa, mặt dựng kính ALU, lan can và cầu thang kính",
