@@ -15,7 +15,9 @@ export const company = {
   ],
   email: "highdoordn@gmail.com",
   emailHref: "mailto:highdoordn@gmail.com",
-  website: "https://highdoor.vn",
+  /** Live public URL (Google indexes this). Change when custom domain is ready. */
+  siteUrl: "https://highdoor.vercel.app",
+  website: "https://highdoor.vercel.app",
   zaloHref: "https://zalo.me/0888244449",
   facebookHref: "https://www.facebook.com/highdoor.0888244449.0944954449/",
   logoSrc: "/brand/logo.png",
